@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Generated from docs/site/privacy.html by tools/site/build-privacy.ps1; edit that file. -->
+<title>Yılan Çığlığı Gizlilik</title>
+<meta name="description" content="Yılan Çığlığı / Serpent's Cry gizlilik politikası · privacy policy">
+<style>
+/* One reading column like a field journal page; the game's own palette (ui_kit.gd): paper, ink, amber, moss. */
+:root {
+  --bg: #f7f0de;
+  --fg: #1d1307;
+  --muted: #5b5640;
+  --accent: #8a5718;
+  --moss: #55682a;
+  --rule: #ddd0ae;
+  --panel: #efe4c8;
+  --display: "Alegreya", Georgia, "Times New Roman", serif;
+  --body: "Alegreya Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14100a; --fg: #f1e6cc; --muted: #bcc1a8; --accent: #ecb75c;
+    --moss: #9fb35a; --rule: #3b3223; --panel: #1f1910; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14100a; --fg: #f1e6cc; --muted: #bcc1a8; --accent: #ecb75c;
+  --moss: #9fb35a; --rule: #3b3223; --panel: #1f1910; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 400 1.0625rem/1.6 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 42rem; margin: 0 auto; padding-block: 2.5rem 4rem; display: grid; gap: 2.75rem; }
+article { display: grid; gap: 1.75rem; }
+header { display: grid; gap: .6rem; }
+.eyebrow { font: 500 .8rem/1.2 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--moss); margin: 0; }
+h1 { font: 700 clamp(2rem, 6vw, 2.75rem)/1.1 var(--display); margin: 0; text-wrap: balance; }
+h2 { font: 700 1.35rem/1.25 var(--display); margin: 0; text-wrap: balance; }
+h3 { font: 500 1.05rem/1.3 var(--body); margin: 0; }
+p, ul { margin: 0; }
+ul { padding-left: 1.2rem; display: grid; gap: .35rem; }
+section { display: grid; gap: .75rem; }
+.meta { color: var(--muted); font-size: .95rem; }
+.meta strong { color: var(--fg); font-weight: 500; }
+.jump { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; font-size: .95rem; }
+a { color: var(--accent); text-underline-offset: .18em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.summary { background: var(--panel); border-left: 3px solid var(--moss); padding: 1rem 1.25rem; display: grid; gap: .5rem; }
+.summary h2 { font-size: 1.1rem; }
+.table { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .97rem; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .75rem .5rem 0; border-bottom: 1px solid var(--rule); }
+th { font-weight: 500; color: var(--muted); font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; }
+code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .88em; overflow-wrap: anywhere; }
+.fill { background: var(--panel); border: 1px dashed var(--accent); padding: 0 .3em; border-radius: 3px; }
+.mail { font-weight: 500; user-select: all; overflow-wrap: anywhere; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
+</style>
+
+<main>
+<article lang="tr" id="tr">
+  <header>
+    <p class="eyebrow">Gizlilik politikası</p>
+    <h1>Yılan Çığlığı</h1>
+    <p class="meta">Yürürlük tarihi: <strong>27 Kasım 2026</strong> · Sürüm 1.5.0 ve sonrası · Android paketi <code>org.kurudere.yilancigligi</code></p>
+    <p class="meta">Geliştirici: Mehmet Altıntarla · İletişim: <a class="mail" href="mailto:mehmetrts@gmail.com">mehmetrts@gmail.com</a></p>
+    <nav class="jump" aria-label="Dil"><a href="#en">English version</a></nav>
+  </header>
+
+  <div class="summary">
+    <h2>Kısaca</h2>
+    <ul>
+      <li>Oyunda hesap yok. Adını, e-postanı, konumunu, rehberini ya da fotoğraflarını istemiyoruz.</li>
+      <li>Oyun ilerlemen ve ayarların yalnızca kendi telefonunda durur; bize gönderilmez.</li>
+      <li>Oyun ücretsizdir; reklamları Google AdMob gösterir. AdMob, reklam göstermek için reklam kimliği ve cihaz bilgisi toplar.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>1. Telefonunda kalan bilgiler</h2>
+    <p>Oyun kaldığın yeri hatırlamak için telefonunun uygulamaya ayrılmış alanına birkaç küçük dosya yazar:</p>
+    <ul>
+      <li><code>campaign.cfg</code>: bölüm ilerlemen, kontrol noktaların, topladığın pullar ve kurtardığın kardeşler;</li>
+      <li><code>settings.cfg</code>: dil, ses, müzik, titreşim, görüntü kalitesi ve zorluk seçimin;</li>
+      <li><code>profile.cfg</code>: açtığın ve taktığın aksesuarlar.</li>
+    </ul>
+    <p>Bu dosyalar internete çıkmaz, bulut yedeğine de alınmaz. Oyunu kaldırdığında ya da Android ayarlarından uygulamanın verilerini temizlediğinde silinirler. Açılamayan eski bir kayıt bulursa oyun onu silmez, telefonunda <code>campaign-okunamayan.cfg</code> adıyla bir kopyasını saklar.</p>
+  </section>
+
+  <section>
+    <h2>2. Reklamlar ve Google AdMob</h2>
+    <p>Reklamları Google'ın AdMob hizmeti gösterir. Reklam yüklenirken Google'ın reklam kütüphanesi şu bilgileri toplar ve Google'a gönderir:</p>
+    <ul>
+      <li>Android reklam kimliği (sıfırlayabildiğin ya da silebildiğin bir kimlik);</li>
+      <li>IP adresi ve ondan çıkan yaklaşık konum (ülke ya da şehir düzeyi);</li>
+      <li>cihaz modeli, Android sürümü, dil ve ağ türü gibi cihaz bilgileri;</li>
+      <li>reklamlarla etkileşimin (bir reklamın gösterilmesi, izlenmesi, tıklanması) ve reklam kütüphanesinin hata kayıtları.</li>
+    </ul>
+    <p>Google bu bilgileri reklam göstermek, reklamların kaç kez gösterildiğini ölçmek, aynı reklamı sürekli göstermemek ve sahte tıklamaları önlemek için kullanır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de kişiselleştirilmiş reklam yalnızca izin verirsen gösterilir (bkz. 3. bölüm). Diğer ülkelerde Google reklamları reklam kimliğine göre kişiselleştirebilir. Telefonun Android'in reklam özelliklerini (Privacy Sandbox) destekliyorsa Google bunları da kullanabilir. Bu bilgileri Google kendi gizlilik politikasına göre işler: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites">Google'ın, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı</a>.</p>
+    <p>Biz geliştirici olarak AdMob'dan senin hakkında kişisel bilgi almayız; yalnızca toplu sayılar görürüz (örneğin bir günde kaç reklam gösterildiği).</p>
+    <h3>Reklamları nerede görürsün</h3>
+    <ul>
+      <li><strong>Ödüllü reklam, isteğe bağlı:</strong> yenildiğinde "İzle · burada doğrul" seçeneği çıkabilir. İzlersen kaldığın yerden %60 canla devam edersin. İzlemek zorunda değilsin; kontrol noktasından ücretsiz devam etmek her zaman mümkündür.</li>
+      <li><strong>Geçiş reklamı:</strong> yalnızca bir kısım bittiğinde, "Devam et" düğmesinin ardından. Oturumun ilk 15 dakikasında hiç çıkmaz; iki geçiş reklamı arasında en az 10 dakika olur, bir saatte en fazla 3 kez çıkar.</li>
+      <li>Savaşta, konuşmalarda ve bölüm sonlarında reklam yoktur. Kalıcı banner reklam kullanmıyoruz.</li>
+      <li>Reklam içerikleri AdMob'un PG düzeyiyle (ebeveyn rehberliğiyle çoğu yaşa uygun) sınırlıdır.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Reklam izni</h2>
+    <p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de oyun, reklamlar yüklenmeden önce Google'ın izin penceresini gösterir. Orada kişiselleştirilmiş reklama izin verebilir ya da reddedebilirsin. Reddedersen yine reklam görürsün, ama bu reklamlar ilgi alanlarına göre seçilmez.</p>
+    <p>Reklam kimliğini istediğin zaman telefonunun Ayarlar uygulamasından sıfırlayabilir ya da silebilirsin: çoğu telefonda <em>Google › Reklamlar</em>, bazılarında <em>Gizlilik › Reklamlar</em>. Reklam kimliğini silersen Google ona dayalı kişiselleştirmeyi durdurur. Verdiğin izin kararını oyunda istediğin zaman değiştirebilirsin: <em>Ayarlar › Gizlilik › Reklam iznini değiştir</em> izin penceresini yeniden açar. Bu düğme yalnızca izin sorulan bölgelerde görünür.</p>
+  </section>
+
+  <section>
+    <h2>4. Oyunun istediği izinler</h2>
+    <div class="table">
+      <table>
+        <thead><tr><th scope="col">İzin</th><th scope="col">Neden</th></tr></thead>
+        <tbody>
+          <tr><td>İnternet, ağ durumu</td><td>Reklamları yüklemek ve bağlantı olmadığını anlamak için. Oyunun kendisi internetsiz de oynanır.</td></tr>
+          <tr><td>Reklam kimliği</td><td>Google AdMob reklamları için (bkz. 2. bölüm).</td></tr>
+          <tr><td>Titreşim</td><td>Darbelerde ve düğmelerde kısa titreşim için. Ayarlar ekranındaki "Titreşim" seçeneğinden kapatabilirsin.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Oyun konumunu, kameranı, mikrofonunu, rehberini ya da dosyalarını istemez.</p>
+  </section>
+
+  <section>
+    <h2>5. Çocuklar</h2>
+    <p>Yılan Çığlığı 13 yaş ve üstü oyuncular için hazırlandı. 13 yaşından küçük çocukları hedeflemiyoruz ve onlardan bilerek bilgi toplamıyoruz. 13 yaşından küçük bir çocuğun oyunu oynadığını düşünüyorsan bize yaz.</p>
+  </section>
+
+  <section>
+    <h2>6. Paylaşım ve satış</h2>
+    <p>Senin hakkında kişisel bilgi toplamıyor, saklamıyor ve satmıyoruz. Reklam için toplanan bilgiler yalnızca 2. bölümde anlatıldığı gibi Google'a gider. Google'ın reklam kütüphanesi bu bilgileri şifreli bağlantıyla (HTTPS) gönderir.</p>
+  </section>
+
+  <section>
+    <h2>7. Hakların</h2>
+    <p>Türkiye'de 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), Avrupa'da Genel Veri Koruma Tüzüğü (GDPR) sana bilgi isteme, düzeltme, silme ve itiraz etme hakları tanır. Biz senin hakkında bilgi tutmadığımız için silinecek bir kaydımız yok; yine de her sorunu <a class="mail" href="mailto:mehmetrts@gmail.com">mehmetrts@gmail.com</a> adresine yazabilirsin, 30 gün içinde yanıtlarız. Google'ın topladığı reklam bilgileri için Google'a <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> sayfasından başvurabilirsin.</p>
+  </section>
+
+  <section>
+    <h2>8. Değişiklikler</h2>
+    <p>Oyun değiştikçe bu politika da güncellenebilir. Güncellemede bu sayfanın üstündeki tarih değişir; önemli bir değişikliği güncelleme notlarında da duyururuz.</p>
+  </section>
+</article>
+
+<hr>
+
+<article lang="en" id="en">
+  <header>
+    <p class="eyebrow">Privacy policy</p>
+    <h1>Serpent's Cry</h1>
+    <p class="meta">Effective date: <strong>27 November 2026</strong> · Version 1.5.0 and later · Android package <code>org.kurudere.yilancigligi</code></p>
+    <p class="meta">Developer: Mehmet Altıntarla · Contact: <a class="mail" href="mailto:mehmetrts@gmail.com">mehmetrts@gmail.com</a></p>
+    <nav class="jump" aria-label="Language"><a href="#tr">Türkçe sürüm</a></nav>
+  </header>
+
+  <div class="summary">
+    <h2>In short</h2>
+    <ul>
+      <li>The game has no account. We do not ask for your name, email, location, contacts or photos.</li>
+      <li>Your progress and settings stay on your own phone and are never sent to us.</li>
+      <li>The game is free and shows ads through Google AdMob. AdMob collects your advertising ID and device information to serve ads.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>1. Data that stays on your phone</h2>
+    <p>To remember where you are, the game writes a few small files to the app's private storage on your phone:</p>
+    <ul>
+      <li><code>campaign.cfg</code>: chapter progress, checkpoints, the scales you collected and the siblings you rescued;</li>
+      <li><code>settings.cfg</code>: language, sound, music, vibration, graphics quality and difficulty;</li>
+      <li><code>profile.cfg</code>: the accessories you unlocked and wear.</li>
+    </ul>
+    <p>These files never go online and are not included in cloud backups. They are deleted when you uninstall the game or clear its data in Android settings. If the game finds an old save it cannot open, it keeps a copy on your phone as <code>campaign-okunamayan.cfg</code> instead of deleting it.</p>
+  </section>
+
+  <section>
+    <h2>2. Ads and Google AdMob</h2>
+    <p>Ads are served by Google AdMob. While an ad loads, Google's ads library collects the following and sends it to Google:</p>
+    <ul>
+      <li>your Android advertising ID (an ID you can reset or delete);</li>
+      <li>your IP address and the approximate location it implies (country or city level);</li>
+      <li>device information such as model, Android version, language and network type;</li>
+      <li>how you interact with ads (an ad shown, watched or tapped) and error logs from the ads library.</li>
+    </ul>
+    <p>Google uses this information to show ads, count how often they are shown, avoid repeating the same ad and prevent fraudulent clicks. In the European Economic Area, the United Kingdom and Switzerland, personalised ads are shown only if you allow them (see section 3). In other countries Google may personalise ads based on your advertising ID. If your phone supports Android's ad features (Privacy Sandbox), Google may use them as well. Google processes this information under its own policies: the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+    <p>As the developer we receive no personal information about you from AdMob, only aggregate numbers (for example, how many ads were shown in a day).</p>
+    <h3>Where you see ads</h3>
+    <ul>
+      <li><strong>Rewarded ad, optional:</strong> when you fall, the game may offer "Watch · rise here". If you watch, you continue on the spot with 60% health. You never have to watch it; continuing from the checkpoint is always free.</li>
+      <li><strong>Interstitial ad:</strong> only after you finish a section, behind its "Continue" button. Never in the first 15 minutes of a session, at least 10 minutes apart, and at most 3 times an hour.</li>
+      <li>There are no ads during combat, dialogue or chapter endings. We do not use banner ads.</li>
+      <li>Ad content is limited to AdMob's PG rating (suitable for most audiences with parental guidance).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Ad consent</h2>
+    <p>In the European Economic Area, the United Kingdom and Switzerland, the game shows Google's consent form before any ad loads. There you can allow or refuse personalised ads. If you refuse, you still see ads, but they are not chosen by your interests.</p>
+    <p>You can reset or delete your advertising ID at any time in your phone's Settings app: on most phones under <em>Google › Ads</em>, on some under <em>Privacy › Ads</em>. If you delete it, Google stops personalising ads based on it. You can change your consent choice in the game at any time: <em>Settings › Privacy › Change ad consent</em> opens the consent form again. The button appears only in regions where consent is asked.</p>
+  </section>
+
+  <section>
+    <h2>4. Permissions the game asks for</h2>
+    <div class="table">
+      <table>
+        <thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead>
+        <tbody>
+          <tr><td>Internet, network state</td><td>To load ads and to notice when there is no connection. The game itself plays offline.</td></tr>
+          <tr><td>Advertising ID</td><td>For Google AdMob ads (see section 2).</td></tr>
+          <tr><td>Vibration</td><td>For short vibrations on hits and buttons. Turn it off with the "Vibration" option in Settings.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The game does not ask for your location, camera, microphone, contacts or files.</p>
+  </section>
+
+  <section>
+    <h2>5. Children</h2>
+    <p>Serpent's Cry is made for players aged 13 and over. We do not target children under 13 and do not knowingly collect information from them. If you believe a child under 13 is playing, please write to us.</p>
+  </section>
+
+  <section>
+    <h2>6. Sharing and sale</h2>
+    <p>We do not collect, store or sell personal information about you. The information collected for ads goes only to Google, as described in section 2. Google's ads library sends it over an encrypted connection (HTTPS).</p>
+  </section>
+
+  <section>
+    <h2>7. Your rights</h2>
+    <p>Turkey's Personal Data Protection Law (KVKK, No. 6698) and, in Europe, the General Data Protection Regulation (GDPR) give you the right to ask about, correct, delete and object to the use of your data. We hold no records about you, so there is nothing of ours to delete. You can still send any question to <a class="mail" href="mailto:mehmetrts@gmail.com">mehmetrts@gmail.com</a>; we answer within 30 days. For the ad data Google collects, contact Google through the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>8. Changes</h2>
+    <p>This policy may change as the game changes. When it does, the date at the top of this page changes, and we announce important changes in the update notes as well.</p>
+  </section>
+</article>
+</main>
+
+</html>

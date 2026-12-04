@@ -70,7 +70,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
   <header>
     <p class="eyebrow">Gizlilik politikası</p>
     <h1>Yılan Çığlığı</h1>
-    <p class="meta">Yürürlük tarihi: <strong>2 Aralık 2026</strong> · Sürüm 1.6.1 ve sonrası · Android paketi <code>org.kurudere.yilancigligi</code></p>
+    <p class="meta">Yürürlük tarihi: <strong>4 Aralık 2026</strong> · Sürüm 1.6.1 ve sonrası · Android paketi <code>org.kurudere.yilancigligi</code></p>
     <p class="meta">Geliştirici: Mehmet Altıntarla · İletişim: <a class="mail" href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a></p>
     <nav class="jump" aria-label="Dil"><a href="#en">English version</a></nav>
   </header>
@@ -90,9 +90,9 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
     <ul>
       <li><code>campaign.cfg</code>: bölüm ilerlemen, kontrol noktaların, topladığın pullar ve kurtardığın kardeşler;</li>
       <li><code>settings.cfg</code>: dil, ses, müzik, titreşim, görüntü kalitesi ve zorluk seçimin;</li>
-      <li><code>profile.cfg</code>: açtığın ve taktığın aksesuarlar, Yadigâr Sandığı'nda senin olan parçalar, Yolculuk Defteri'nin kayıtları (başarımların, düşüş sayıların, en iyi sürelerin);</li>
+      <li><code>profile.cfg</code>: açtığın ve taktığın aksesuarlar, Yadigâr Sandığı'nda senin olan parçalar ve parça başına tamamladığın reklam sayısı, Yolculuk Defteri'nin kayıtları (başarımların, düşüş sayıların, en iyi sürelerin);</li>
       <li><code>journal</code> klasörü: oyunun içinde çektiğin kareler, deri değiştirme ve aile resimleri, hazırladığın kartpostallar (yalnızca oyunun görüntüsü; telefonunun galerisine ve kamerasına dokunmaz);</li>
-      <li><code>test_gunlugu.csv</code>: yalnızca Ayarlar › Gizlilik'te Test günlüğü'nü açarsan. İçinde geçtiğin kısımlar, süreler, düşüşler, oyun sürümü, görüntü ve yardım ayarların ve telefonunun modeli vardır; adın, hesabın, konumun ya da reklam kimliğin yoktur. Aynı yerden silebilirsin.</li>
+      <li><code>test_gunlugu.csv</code>: yalnızca Ayarlar › Gizlilik'te Test günlüğü'nü açarsan. Günlük geçtiğin kısımları, süreleri, düşüşleri, oyun sürümünü, görüntü ve yardım ayarlarını ve telefonunun modelini içerir. Reklamın hangi ekranda açıldığını, gösterilip gösterilmediğini ve ödülün verilip verilmediğini de yazar. Adın, hesabın, konumun ve reklam kimliğin günlükte yer almaz. Aynı yerden silebilirsin.</li>
     </ul>
     <p>Oyun bu dosyaları hiçbir yere göndermez; bulut yedeğine de alınmazlar. Bir kareyi, kartpostalı ya da test günlüğünü yalnızca sen "Paylaş"a basıp Android'in paylaşma penceresinde bir uygulama seçersen, seçtiğin uygulamaya verilir. Oyunu kaldırdığında ya da Android ayarlarından uygulamanın verilerini temizlediğinde silinirler. Açılamayan eski bir kayıt bulursa oyun onu silmez, telefonunda <code>campaign-okunamayan.cfg</code> adıyla bir kopyasını saklar.</p>
   </section>
@@ -110,8 +110,8 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
     <p>Biz geliştirici olarak AdMob'dan senin hakkında kişisel bilgi almayız; yalnızca toplu sayılar görürüz (örneğin bir günde kaç reklam gösterildiği).</p>
     <h3>Reklamları nerede görürsün</h3>
     <ul>
-      <li><strong>Ödüllü reklam, isteğe bağlı:</strong> yenildiğinde "İzle · burada doğrul" seçeneği çıkabilir. İzlersen kaldığın yerden %60 canla devam edersin. İzlemek zorunda değilsin; kontrol noktasından ücretsiz devam etmek her zaman mümkündür.</li>
-      <li><strong>Ödüllü reklam, isteğe bağlı (1.7.0'dan itibaren):</strong> Yadigâr Sandığı'nı açarsan bir silahın ya da takının süslü bir eşini tek bir reklam izleyerek alabilirsin. Düğme bunun bir reklam olduğunu ve ne vereceğini söyler. Parçalar yalnızca görünüştür, güç vermez; hiçbiri hikâye için gerekmez. Hangi parçaların senin olduğu yalnızca telefonunda yazılıdır; oyunu kaldırırsan ya da verilerini silersen onlar da silinir. Reklamı yarıda kapatırsan bir şey kaybetmezsin.</li>
+      <li><strong>Ödüllü reklam, isteğe bağlı:</strong> aynı kontrol noktası dilimindeki ikinci düşüşten sonra reklam hazırsa "Reklam izle · burada doğrul" seçeneği çıkabilir. Ödül, dilim başına bir kez kaldığın yerden %60 canla devam etmeni sağlar. Kontrol noktasından ücretsiz devam etmek her zaman mümkündür.</li>
+      <li><strong>Ödüllü reklam, isteğe bağlı (1.7.0'dan itibaren):</strong> Yadigâr Sandığı'ndaki bir parçayı almak için bir, iki ya da üç ödüllü reklamı tamamlaman gerekir. Sandık, her parçanın ödülünü, gereken reklam sayısını ve ilerlemeni gösterir. 1.8.5 sürümünden itibaren Usta işi silahlar kuşanıldığında hikâyedeki karşılıklarından %25 daha fazla temel hasar verir. Sandıktaki diğer parçalar görünümü değiştirir. Bütün parçalar isteğe bağlıdır. Parça sahipliği ve reklam ilerlemesi yalnızca telefonunda saklanır. Oyunu kaldırırsan ya da verilerini silersen bu kayıtlar da silinir. Yarıda kapattığın reklam sayılmaz ve biriken ilerlemen korunur.</li>
       <li><strong>Geçiş reklamı:</strong> yalnızca bir kısım bittiğinde, "Devam et" düğmesinin ardından. Oturumun ilk 15 dakikasında hiç çıkmaz; iki geçiş reklamı arasında en az 10 dakika olur, bir saatte en fazla 3 kez çıkar.</li>
       <li>Savaşta, konuşmalarda ve bölüm sonlarında reklam yoktur. Kalıcı banner reklam kullanmıyoruz.</li>
       <li>Reklam içerikleri AdMob'un PG düzeyiyle (ebeveyn rehberliğiyle çoğu yaşa uygun) sınırlıdır.</li>
@@ -167,7 +167,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
   <header>
     <p class="eyebrow">Privacy policy</p>
     <h1>Serpent's Cry</h1>
-    <p class="meta">Effective date: <strong>2 December 2026</strong> · Version 1.6.1 and later · Android package <code>org.kurudere.yilancigligi</code></p>
+    <p class="meta">Effective date: <strong>4 December 2026</strong> · Version 1.6.1 and later · Android package <code>org.kurudere.yilancigligi</code></p>
     <p class="meta">Developer: Mehmet Altıntarla · Contact: <a class="mail" href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a></p>
     <nav class="jump" aria-label="Language"><a href="#tr">Türkçe sürüm</a></nav>
   </header>
@@ -187,9 +187,9 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
     <ul>
       <li><code>campaign.cfg</code>: chapter progress, checkpoints, the scales you collected and the siblings you rescued;</li>
       <li><code>settings.cfg</code>: language, sound, music, vibration, graphics quality and difficulty;</li>
-      <li><code>profile.cfg</code>: the accessories you unlocked and wear, the pieces of the Heirloom Chest that are yours, and the journal's records (your feats, falls and best times);</li>
+      <li><code>profile.cfg</code>: the accessories you unlocked and wear, the Heirloom Chest pieces you own and the number of ads you completed for each piece, and the journal's records (your feats, falls and best times);</li>
       <li>the <code>journal</code> folder: the pictures you take inside the game, the shedding and family pictures and the postcards you make (the game's own image only; it never touches your phone's gallery or camera);</li>
-      <li><code>test_gunlugu.csv</code>: only if you switch on the test log in Settings › Privacy. It holds the stages you passed, times, falls, the game version, your graphics and assist settings and your phone's model; not your name, account, location or advertising ID. You can delete it in the same place.</li>
+      <li><code>test_gunlugu.csv</code>: only if you switch on the test log in Settings › Privacy. It records the stages you passed, times, falls, game version, graphics and assist settings, and phone model. It also records where an ad was opened, whether it appeared, and whether it granted a reward. Your name, account, location and advertising ID are excluded. You can delete it in the same place.</li>
     </ul>
     <p>The game sends these files nowhere, and they are not included in cloud backups. A picture, a postcard or the test log is handed to another app only when you press "Share" and choose that app in Android's share sheet. They are deleted when you uninstall the game or clear its data in Android settings. If the game finds an old save it cannot open, it keeps a copy on your phone as <code>campaign-okunamayan.cfg</code> instead of deleting it.</p>
   </section>
@@ -207,8 +207,8 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
     <p>As the developer we receive no personal information about you from AdMob, only aggregate numbers (for example, how many ads were shown in a day).</p>
     <h3>Where you see ads</h3>
     <ul>
-      <li><strong>Rewarded ad, optional:</strong> when you fall, the game may offer "Watch · rise here". If you watch, you continue on the spot with 60% health. You never have to watch it; continuing from the checkpoint is always free.</li>
-      <li><strong>Rewarded ad, optional (from 1.7.0):</strong> if you open the Heirloom Chest, you can get an ornate twin of a weapon or a piece of jewellery by watching a single ad. The button says that it is an ad and what it gives. The pieces are looks only and add no power; none is needed for the story. Which pieces are yours is written only on your phone; if you uninstall the game or clear its data, they are deleted too. Closing an ad early costs you nothing.</li>
+      <li><strong>Rewarded ad, optional:</strong> when an ad is ready after your second fall in the same checkpoint segment, the game may offer to show it. The reward lets you continue on the spot once per segment with 60% health. Continuing from the checkpoint is always free.</li>
+      <li><strong>Rewarded ad, optional (from 1.7.0):</strong> To claim a piece from the Heirloom Chest, you need to complete one, two, or three rewarded ads. The chest shows the reward, the number of ads required, and your progress for each piece. Starting in version 1.8.5, Masterwork weapons deal 25% more base damage than their story counterparts while equipped. The other pieces in the chest change appearance. All pieces are optional. Ownership and ad progress are stored only on your phone. Uninstalling the game or clearing its data deletes these records. Closing an ad early leaves your existing progress intact and does not count toward the reward.</li>
       <li><strong>Interstitial ad:</strong> only after you finish a section, behind its "Continue" button. Never in the first 15 minutes of a session, at least 10 minutes apart, and at most 3 times an hour.</li>
       <li>There are no ads during combat, dialogue or chapter endings. We do not use banner ads.</li>
       <li>Ad content is limited to AdMob's PG rating (suitable for most audiences with parental guidance).</li>
